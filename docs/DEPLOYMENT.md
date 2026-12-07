@@ -3,7 +3,7 @@
 1. Mở Google Spreadsheet được chỉ định.
 2. Chọn **Extensions → Apps Script**.
 3. Tạo từng file `.gs` giống thư mục `apps-script/` và sao chép mã nguồn.
-4. Xác nhận `SPREADSHEET_ID` trong `Config.gs`.
+4. Trong **Project Settings → Script properties**, đặt `SPREADSHEET_ID` bằng ID của bảng tính đang dùng.
 5. Chạy `setupSpreadsheet()` và cấp quyền.
 6. Chạy `setAccessToken('token-ngẫu-nhiên-dài')`.
 7. Tùy chọn chạy `seedDemoData()` đúng một lần.
