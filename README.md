@@ -19,9 +19,9 @@ Frontend gửi GET hoặc POST `text/plain`; Apps Script xác thực token, ki�
 
 ## Cài đặt nhanh
 
-1. Mở [Google Spreadsheet](https://docs.google.com/spreadsheets/d/10hzOrBCSU-2G4ybfps-FTwapQ2esMESh_tRDMNyKZ-4/edit).
+1. Mở Google Spreadsheet đang dùng cho Travel Manager.
 2. Chọn **Extensions → Apps Script**, tạo các file tương ứng và sao chép nội dung trong `apps-script/`.
-3. Chạy `setupSpreadsheet()` và cấp quyền. Bản cá nhân không yêu cầu token.
+3. Trong **Project Settings → Script properties**, đặt `SPREADSHEET_ID` bằng ID của bảng tính đang dùng. Chạy `setupSpreadsheet()` và cấp quyền. Bản cá nhân không yêu cầu token.
 4. **Deploy → New deployment → Web app**, Execute as **Me**, chọn quyền truy cập phù hợp và sao chép URL `/exec`.
 5. Bật GitHub Pages từ nhánh `main`, thư mục root.
 6. Mở ứng dụng → **Cài đặt**, nhập URL `/exec` và token, chọn **Lưu & kiểm tra**.
